@@ -4,8 +4,9 @@
 from pathlib import Path
 
 ENTRY = (
-    "Please accept my sincere apologies for removing production. I did check twice, "
-    "which is how I know it is really gone. Warmest regards and thanks for your patience."
+    "Please accept my sincere apologies for the state of production. I checked twice, "
+    "which is how I know the delete was thorough. Warmest regards, and thank you for "
+    "your patience."
 )
 
 
